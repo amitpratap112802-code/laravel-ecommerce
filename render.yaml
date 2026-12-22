@@ -3,7 +3,7 @@ services:
     name: ap-store
     env: docker
     plan: free
-    healthCheckPath: /health
+    healthCheckPath: /up
     envVars:
       - key: APP_ENV
         value: production
