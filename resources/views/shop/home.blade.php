@@ -1,5 +1,5 @@
 @extends('layouts.app')@section('title','Home')@section('content')
-<section class="hero"><div><span class="pill">🔥 Festive Sale — up to 40% off</span>
+<section class="hero"><div><span class="eyebrow">AP Store · Est. for India</span><span class="pill">🔥 Festive Sale — up to 40% off</span>
 <h1>Shop smarter.<br>Live <em>brighter.</em></h1><p>Electronics, fashion, home & fitness — premium picks, honest prices, fast delivery across India.</p>
 <div class="herocta"><a class="btn big" href="{{ route('products') }}">Shop now →</a><a class="btn ghost big" href="{{ route('products',['sort'=>'rating']) }}">⭐ Top rated</a></div>
 <div class="herostats"><span><b>12+</b> curated products</span><span><b>4.7★</b> avg rating</span><span><b>COD</b> available</span></div></div>

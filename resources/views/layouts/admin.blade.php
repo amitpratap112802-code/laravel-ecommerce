@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>@yield('title','Admin') — AP Store</title><link rel="stylesheet" href="{{ asset('css/app.css') }}"></head><body class="adminbody">
+<title>@yield('title','Admin') — AP Store</title><meta name="theme-color" content="#BE123C"><link rel="stylesheet" href="{{ asset('css/app.css') }}?v=2"></head><body class="adminbody">
 <aside class="sidebar"><a class="logo light" href="{{ route('admin.dashboard') }}"><span class="logo-mark">A</span> AP<span>Admin</span></a>
 <nav><a href="{{ route('admin.dashboard') }}" class="{{ request()->routeIs('admin.dashboard')?'active':'' }}">📊 Dashboard</a>
 <a href="{{ route('admin.products') }}" class="{{ request()->routeIs('admin.products*')?'active':'' }}">🛍️ Products</a>

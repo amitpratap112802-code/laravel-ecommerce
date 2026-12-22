@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>@yield('title','AP Store') — Laravel E-Commerce</title><link rel="stylesheet" href="{{ asset('css/app.css') }}"></head>
+<title>@yield('title','AP Store') — Laravel E-Commerce</title><meta name="theme-color" content="#BE123C"><link rel="stylesheet" href="{{ asset('css/app.css') }}?v=2"></head>
 <body>
 <div class="topstrip">🚚 Free delivery over ₹999 &nbsp;•&nbsp; COD available &nbsp;•&nbsp; Built with Laravel {{ app()->version() }}</div>
 <header class="header"><div class="wrap nav">
