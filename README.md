@@ -36,3 +36,9 @@ Change these passwords before any real deployment.
 - UPI is a labelled demo option; no payment gateway is integrated and no real payment is taken.
 - Product images are emoji/CSS tiles, not uploaded photos (admin can change emoji + tile colour).
 - Email verification / password reset mail not configured.
+
+## Live Deploy (Render)
+1-click: https://render.com/deploy?repo=https://github.com/amitpratap112802-code/laravel-ecommerce
+Or Render Dashboard > New > Blueprint > select this repo. Docker + render.yaml auto-configures.
+Env checklist: APP_ENV=production, APP_DEBUG=false, DB_CONNECTION=sqlite. APP_KEY auto-generated on start if missing.
+Demo logins: admin@apstore.test / admin12345, customer@apstore.test / customer12345. UPI is DEMO PAYMENT — NOT REAL. Free tier sleeps when idle; sqlite resets on redeploy (demo only).

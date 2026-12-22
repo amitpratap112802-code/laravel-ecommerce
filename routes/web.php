@@ -36,3 +36,5 @@ Route::middleware('guest')->group(function(){
  Route::post('/register',[AuthController::class,'register']);
 });
 Route::post('/logout',[AuthController::class,'logout'])->middleware('auth')->name('logout');
+
+Route::get('/health', fn () => response()->json(['status' => 'ok']));
